@@ -4,7 +4,7 @@ Terminal oyununun tarayıcıda baştan sona oynanan sürümü. Kurallar Python k
 
 ## Çalıştırma
 
-1. `radarzero/frontend/` klasörünü aç.
+1. `frontend/` klasörünü aç.
 2. `index.html` dosyasına çift tıkla. Varsayılan tarayıcıda (Chrome, Edge, Firefox) açılır.
 
 Python, Node veya internet gerekmez. İnternet yoksa yalnızca yazı tipleri sistem yazı tipine düşer.
@@ -18,8 +18,7 @@ frontend/
 ├── rules.js            # Oyun kuralları: Board, Ship, Computer, parseCoordinate (Python'un JS karşılığı)
 ├── game.js             # main.py'nin rolü: tur akışı, ekran, animasyon, ses, giriş
 ├── tests/rules.test.js # rules.js testleri (Python testlerinin karşılığı)
-├── README.md           # English version
-└── README.tr.md        # Bu dosya (Türkçe)
+└── README.md           # Bu dosya
 ```
 
 ## Nasıl oynanır
@@ -54,6 +53,6 @@ Kurallar Python oyunuyla aynıdır: 8×8 tahta, A–H / 1–8, filo Zırhlı (4)
 Node.js varsa (yalnızca geliştirme için, oyunu oynamak için gerekmez):
 
 ```text
-cd radarzero/frontend
+cd frontend
 node --test
 ```
