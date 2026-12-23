@@ -19,12 +19,12 @@ class Computer:
     def choose_shot(self, size):
         """Return a random (row, col) that has not been chosen before."""
         # Every cell on the board that has not been chosen yet.
-        free_cells = [
-            (row, col)
-            for row in range(size)
-            for col in range(size)
-            if (row, col) not in self.shots_taken
-        ]
+        free_cells = []
+        for row in range(size):
+            for col in range(size):
+                if (row, col) not in self.shots_taken:
+                    free_cells.append((row, col))
+
         if not free_cells:
             raise RuntimeError("Every cell has already been shot")
 
